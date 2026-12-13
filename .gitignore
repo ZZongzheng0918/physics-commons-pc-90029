@@ -1,0 +1,11 @@
+reference/
+__pycache__/
+*.o
+*.pdb
+*.exe
+.env
+.venv/
+study/contour
+study/prefix
+study/moments
+replay*.json

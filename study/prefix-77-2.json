@@ -1,0 +1,179 @@
+{
+  "target": "77/1000",
+  "level": 2,
+  "depth_limit": 10,
+  "all_verified": true,
+  "source_sha256": "02c02349d1b3b7049367fa72e9fd41f782f17144756f6c7c2d1d0ddeafd54bb6",
+  "verified_leaves": 35655,
+  "elapsed_seconds": 172.562,
+  "blocks": [
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "1",
+        "2",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[1,2) limit=10\nblock 1 passed, cumulative leaves 869, depth 3, minimum 0.000204567\nVERIFIED blocks=[1,2) leaves=869 direct=538 dual=331 rotated=0 polynomial=0 attempts=1148 steps=3085824 minimum=0.000204566999011",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "2",
+        "3",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[2,3) limit=10\nblock 2 passed, cumulative leaves 386, depth 2, minimum 0.0025750972\nVERIFIED blocks=[2,3) leaves=386 direct=23 dual=363 rotated=0 polynomial=0 attempts=504 steps=1354752 minimum=0.00257509721662",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "3",
+        "4",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[3,4) limit=10\nblock 3 passed, cumulative leaves 287, depth 2, minimum 0.0033923093\nVERIFIED blocks=[3,4) leaves=287 direct=13 dual=274 rotated=0 polynomial=0 attempts=372 steps=999936 minimum=0.0033923093199",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "4",
+        "5",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[4,5) limit=10\nblock 4 passed, cumulative leaves 248, depth 2, minimum 0.00077501152\nVERIFIED blocks=[4,5) leaves=248 direct=12 dual=236 rotated=0 polynomial=0 attempts=320 steps=860160 minimum=0.000775011518436",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "5",
+        "6",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[5,6) limit=10\nblock 5 passed, cumulative leaves 350, depth 3, minimum 0.0001502968\nVERIFIED blocks=[5,6) leaves=350 direct=13 dual=334 rotated=3 polynomial=0 attempts=456 steps=1225728 minimum=0.000150296801921",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "6",
+        "7",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[6,7) limit=10\nblock 6 passed, cumulative leaves 440, depth 4, minimum 2.0163736e-05\nVERIFIED blocks=[6,7) leaves=440 direct=14 dual=317 rotated=4 polynomial=105 attempts=632 steps=1698816 minimum=2.01637364352e-05",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "7",
+        "8",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[7,8) limit=10\nblock 7 passed, cumulative leaves 803, depth 5, minimum 3.2597959e-05\nVERIFIED blocks=[7,8) leaves=803 direct=15 dual=226 rotated=0 polynomial=562 attempts=1643 steps=4416384 minimum=3.2597959443e-05",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "8",
+        "9",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[8,9) limit=10\nblock 8 passed, cumulative leaves 2795, depth 6, minimum 6.7428687e-06\nVERIFIED blocks=[8,9) leaves=2795 direct=15 dual=210 rotated=0 polynomial=2570 attempts=6990 steps=18789120 minimum=6.74286874247e-06",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "9",
+        "10",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[9,10) limit=10\nblock 9 passed, cumulative leaves 11297, depth 7, minimum 1.2727562e-05\nVERIFIED blocks=[9,10) leaves=11297 direct=15 dual=195 rotated=0 polynomial=11087 attempts=29686 steps=79795968 minimum=1.27275619726e-05",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "10",
+        "11",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[10,11) limit=10\nblock 10 passed, cumulative leaves 11654, depth 7, minimum 1.3250338e-05\nVERIFIED blocks=[10,11) leaves=11654 direct=15 dual=190 rotated=0 polynomial=11449 attempts=30650 steps=82387200 minimum=1.32503384144e-05",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "11",
+        "12",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[11,12) limit=10\nblock 11 passed, cumulative leaves 4472, depth 6, minimum 1.528403e-05\nVERIFIED blocks=[11,12) leaves=4472 direct=17 dual=207 rotated=0 polynomial=4248 attempts=11477 steps=30850176 minimum=1.52840300439e-05",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "prefix",
+        "77",
+        "2",
+        "12",
+        "13",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=77/1000 h_level=2 steps=1344 blocks=[12,13) limit=10\nblock 12 passed, cumulative leaves 2054, depth 5, minimum 0.00014142283\nVERIFIED blocks=[12,13) leaves=2054 direct=17 dual=216 rotated=2 polynomial=1819 attempts=5001 steps=13442688 minimum=0.00014142282807",
+      "stderr": ""
+    }
+  ]
+}

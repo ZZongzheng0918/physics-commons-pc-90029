@@ -1,0 +1,10 @@
+lower_validated.json positive verdict with claimed lower 0.07363524486874
+lower_recheck.json positive verdict with claimed lower 0.07363524486874
+contour-80-2.json 12 blocks, leaves 25197 max depth 7 min diagnostic 8.46916389685e-07
+contour-80-3.json 12 blocks, leaves 21162 max depth 7 min diagnostic 1.32386746171e-06
+prefix-78-2.json 12 blocks, leaves 14925 max depth 6 min diagnostic 1.5621442271e-05
+prefix-77-2.json 12 blocks, leaves 35655 max depth 7 min diagnostic 6.74286874247e-06
+moments-76-2.json 12 blocks, leaves 25476 max depth 7 min diagnostic 4.41440962007e-07
+moments-76-3.json 12 blocks, leaves 24075 max depth 7 min diagnostic 8.94053811429e-07
+Width 0.00236475513126 DeltaW (rounded) 0.212814914023552882254574390250978727823800875635
+PASS stored reports and arithmetic. Replay the solvers for verification.
