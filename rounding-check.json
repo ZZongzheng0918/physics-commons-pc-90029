@@ -1,0 +1,187 @@
+{
+  "target": "76/1000",
+  "level": 2,
+  "depth_limit": 10,
+  "all_verified": true,
+  "source_sha256": "61560b1b6a3899c99e0b86bd298d5ad2a0a33032bbc36d2ce35f93f13db02b94",
+  "verified_leaves": 25476,
+  "elapsed_seconds": 199.676,
+  "blocks": [
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "1",
+        "2",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[1,2) limit=10\nblock 1 passed, cumulative leaves 890, depth 3, minimum 0.00010345594\nVERIFIED blocks=[1,2) leaves=890 direct=563 dual=327 rotated=0 polynomial=0 attempts=1176 steps=3161088 minimum=0.000103455937799",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "2",
+        "3",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[2,3) limit=10\nblock 2 passed, cumulative leaves 386, depth 2, minimum 0.00053112739\nVERIFIED blocks=[2,3) leaves=386 direct=22 dual=364 rotated=0 polynomial=0 attempts=504 steps=1354752 minimum=0.00053112738925",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "3",
+        "4",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[3,4) limit=10\nblock 3 passed, cumulative leaves 287, depth 2, minimum 0.00072024079\nVERIFIED blocks=[3,4) leaves=287 direct=13 dual=274 rotated=0 polynomial=0 attempts=372 steps=999936 minimum=0.000720240794826",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "4",
+        "5",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[4,5) limit=10\nblock 4 passed, cumulative leaves 266, depth 3, minimum 0.00020722571\nVERIFIED blocks=[4,5) leaves=266 direct=12 dual=254 rotated=0 polynomial=0 attempts=344 steps=924672 minimum=0.000207225709185",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "5",
+        "6",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[5,6) limit=10\nblock 5 passed, cumulative leaves 383, depth 4, minimum 0.00073583901\nVERIFIED blocks=[5,6) leaves=383 direct=13 dual=367 rotated=3 polynomial=0 attempts=500 steps=1344000 minimum=0.000735839005162",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "6",
+        "7",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[6,7) limit=10\nblock 6 passed, cumulative leaves 518, depth 4, minimum 6.3084688e-05\nVERIFIED blocks=[6,7) leaves=518 direct=14 dual=354 rotated=3 polynomial=147 attempts=788 steps=2118144 minimum=6.30846880074e-05",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "7",
+        "8",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[7,8) limit=10\nblock 7 passed, cumulative leaves 1067, depth 5, minimum 9.8912758e-05\nVERIFIED blocks=[7,8) leaves=1067 direct=15 dual=229 rotated=0 polynomial=823 attempts=1983 steps=5330304 minimum=9.89127584577e-05",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "8",
+        "9",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[8,9) limit=10\nblock 8 passed, cumulative leaves 2564, depth 6, minimum 5.1875231e-05\nVERIFIED blocks=[8,9) leaves=2564 direct=15 dual=202 rotated=0 polynomial=2347 attempts=4230 steps=11370240 minimum=5.18752308923e-05",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "9",
+        "10",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[9,10) limit=10\nblock 9 passed, cumulative leaves 6230, depth 7, minimum 4.3067349e-07\nVERIFIED blocks=[9,10) leaves=6230 direct=15 dual=189 rotated=0 polynomial=6026 attempts=9248 steps=24858624 minimum=4.30673488983e-07",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "10",
+        "11",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[10,11) limit=10\nblock 10 passed, cumulative leaves 6620, depth 7, minimum 1.0533353e-06\nVERIFIED blocks=[10,11) leaves=6620 direct=17 dual=203 rotated=0 polynomial=6400 attempts=9844 steps=26460672 minimum=1.05333531181e-06",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "11",
+        "12",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[11,12) limit=10\nblock 11 passed, cumulative leaves 3689, depth 6, minimum 2.9437679e-06\nVERIFIED blocks=[11,12) leaves=3689 direct=17 dual=199 rotated=0 polynomial=3473 attempts=5983 steps=16082304 minimum=2.94376790999e-06",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "moments",
+        "76",
+        "2",
+        "12",
+        "13",
+        "10"
+      ],
+      "exit": 0,
+      "ok": true,
+      "stdout": "sigma=76/1000 h_level=2 steps=1344 blocks=[12,13) limit=10\nblock 12 passed, cumulative leaves 2576, depth 5, minimum 5.7643216e-05\nVERIFIED blocks=[12,13) leaves=2576 direct=17 dual=219 rotated=12 polynomial=2328 attempts=6036 steps=16224768 minimum=5.76432163349e-05",
+      "stderr": ""
+    }
+  ],
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "widening": "16 representable steps outward, or +/-2^-879 if |x| < 2^-880"
+}

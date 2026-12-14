@@ -13,3 +13,7 @@ PC-90029, 13 December 2026. This is a reconstruction guide for reviewers. The li
 9. A diagnostic at target 0.075 around $a=0.331,\ k=0.61$ remained inconclusive on spatial level 2 even at depth 12. This diagnoses a limitation of the current enclosure. It supplies no evidence that a growing eigenvalue exceeds 0.075. Further improvement may require retaining correlations in the quadratic Riccati remainder or using a sharper joint parameter expansion.
 
 The computations were run locally. The summary and logs do not represent an official Physics Commons check, a full exported agent trajectory or a claim that this particular control is optimal.
+
+## 14 December 2026 · Endpoint arithmetic replay
+
+Ran `python3 -I -B rounding_check.py 6` with GCC 11.4.0 and Python 3.10.12 on Linux. The generated source SHA-256 is `61560b1b6a3899c99e0b86bd298d5ad2a0a33032bbc36d2ce35f93f13db02b94`. The [second level-two run](rounding-check.json) reproduced all 12 block counts with a different implementation of endpoint widening. The original source and proof files are unchanged.
